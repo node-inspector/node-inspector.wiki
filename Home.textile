@@ -1,6 +1,6 @@
 h1. Table of Contents
 
-* [[Screensots]]
+* [[Screenshots]]
 
 * [[Getting Started - from scratch]]
 
