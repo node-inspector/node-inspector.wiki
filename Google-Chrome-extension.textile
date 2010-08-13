@@ -1,0 +1,27 @@
+node-inspector can be used as a chrome extension
+
+h2. Setup
+
+# install Google Chrome version 6.0.466.0 or later
+# start Chrome with the @--enable-experimental-extension-apis@ flag
+# from the extensions page
+## enable developer mode
+## click "load unpacked extension..."
+## open the folder node-inspector/front-end
+
+You should now see a yellow triangle icon for nodeJS Inspector by the address bar
+
+h2. Extra Features
+* right-click context menu items
+** edit breakpoint... (conditional breakpoint)
+** continue to line
+
+h2. Limitations
+
+Currently the extension can only be used to connect to the inspector.js process running on the localhost:8080
+
+h3. Troubleshooting
+
+If you see:
+* Could not load extension from 'node-inspector/front-end'. Invalid value for 'permissions[ 0 ]'
+* Delete the line containing @"experimental"@ from your @front-end/manifest.json@ file
