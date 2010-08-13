@@ -8,6 +8,9 @@ h4. Working
 
 h4. Broken
 
+* Firefox
+** 3.6.*
+
 h2. OS X
 
 h4. Working
