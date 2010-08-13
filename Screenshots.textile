@@ -1,0 +1,16 @@
+
+h3. Source View
+
+[[screenshots/overview.png|width=300px]]
+
+h3. Mouseover Context
+
+[[screenshots/popup1.png|width=300px]]
+
+h3. Console View
+
+[[screenshots/console.png|width=300px]]
+
+h3. Heap Snapshots - (coming soon)
+
+[[screenshots/heap.png|width=300px]]
