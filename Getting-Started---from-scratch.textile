@@ -1,0 +1,30 @@
+h2. On Ubuntu (lucid)
+
+Please don't be offended by the explicit commands, I know you know them already, but my dad doesn't :)
+
+* download and install chrome
+## "http://www.chromium.org/getting-involved/dev-channel":http://www.chromium.org/getting-involved/dev-channel
+
+* sudo apt-get install git-core g++ libssl-dev
+
+* create a source directory
+## mkdir ~/code
+## cd ~/code
+
+* download node
+## git clone http://github.com/ry/node.git
+## cd node
+## configure --debug
+## make
+## make install
+## cd ..
+
+* download node-inspector
+## git clone http://github.com/dannycoates/node-inspector.git
+## cd node-inspector
+## node bin/inspector.js --start=test/hello.js
+
+* browse to http://127.0.0.1:8080 in chrome
+
+* if you can't get javascript source to pop up, send me an email
+## git log -1
