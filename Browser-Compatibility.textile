@@ -27,4 +27,12 @@ h2. Windows
 
 h4. Working
 
+* Chrome
+** 6.0.* - fully
+** 5.0.* - browse to localhost broken, use 127.0.0.1
+
 h4. Broken
+
+* IE
+** 8.*
+** 7.*
