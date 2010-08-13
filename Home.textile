@@ -1,5 +1,3 @@
-h1. Table of Contents
-
 * [[Screenshots]]
 
 * [[Getting Started - from scratch]]
