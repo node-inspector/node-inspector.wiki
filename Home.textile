@@ -5,3 +5,5 @@
 * [[Keyboard Shortcuts]]
 
 * [[Browser Compatibility]]
+
+* [[Troubleshooting]]
