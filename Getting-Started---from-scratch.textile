@@ -14,6 +14,7 @@ Please don't be offended by the explicit commands, I know you know them already,
 * download node
 ## git clone http://github.com/ry/node.git
 ## cd node
+## export GCC_VERSION=44
 ## configure --debug
 ## make
 ## make install
