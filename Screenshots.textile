@@ -1,15 +1,15 @@
 h3. Source View
 
-[[images/overview.png|width=600px]]
+[[/images/overview.png|width=600px]]
 
 h3. Mouseover Context
 
-[[images/popup1.png|width=600px]]
+[[/images/popup1.png|width=600px]]
 
 h3. Console View
 
-[[images/console.png|width=600px]]
+[[/images/console.png|width=600px]]
 
 h3. Heap Snapshots - (coming soon)
 
-[[images/heap.png|width=600px]]
+[[/images/heap.png|width=600px]]
