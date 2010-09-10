@@ -15,7 +15,7 @@ Please don't be offended by the explicit commands, I know you know them already,
 ## git clone http://github.com/ry/node.git
 ## cd node
 ## export GCC_VERSION=44
-## configure --debug
+## configure
 ## make
 ## make install
 ## cd ..
@@ -23,7 +23,8 @@ Please don't be offended by the explicit commands, I know you know them already,
 * download node-inspector
 ## git clone http://github.com/dannycoates/node-inspector.git
 ## cd node-inspector
-## node bin/inspector.js --start=test/hello.js
+## node bin/inspector.js &
+## node --debug test/hello.js
 
 * browse to http://127.0.0.1:8080 in chrome
 
