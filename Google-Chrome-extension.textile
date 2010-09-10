@@ -1,3 +1,9 @@
+h2. The Chrome extension is no longer being developed
+
+h3. The information on this page only applies to v0.0.1
+
+
+
 node-inspector can be used as a chrome extension
 
 h2. Setup
