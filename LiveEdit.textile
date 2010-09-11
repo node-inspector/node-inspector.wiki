@@ -1,0 +1,6 @@
+h2. Editing running code
+
+# double-click on the line of code you'd like to edit
+# change the code
+# hit tab or click outside of the edit area
+# you just changed running code!
