@@ -1,0 +1,5 @@
+Debugging can really suck sometimes. Having help from another pair of eyes often makes it much easier.
+
+h2. Debugging with friends
+
+It's easy! Just have your buddy connect to node-inspector at the same url as you do. They can do everything you can. You can independently explore the source, use the console, and explore variables. You share breakpoints, and the step controls are shared, so you'll always be in sync.
