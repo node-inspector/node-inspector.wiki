@@ -11,8 +11,9 @@ Please don't be offended by the explicit commands, I know you know them already,
 ## mkdir ~/code
 ## cd ~/code
 
-* download node
+* download node  
 ## git clone http://github.com/ry/node.git
+## git checkout v0.2;   (or latest stable branch)
 ## cd node
 ## export GCC_VERSION=44
 ## configure
@@ -25,6 +26,10 @@ Please don't be offended by the explicit commands, I know you know them already,
 ## cd node-inspector
 ## node bin/inspector.js &
 ## node --debug test/hello.js
+
+* OR if you are familiar with npm.  sudo npm install node-inspector
+node-inspector &
+node --debug path/to/yourprogram.js
 
 * browse to http://127.0.0.1:8080 in chrome
 
