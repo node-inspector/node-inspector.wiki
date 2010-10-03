@@ -7,3 +7,4 @@ h2. Debugger Keyboard Commands
 |Step Over | F10 or ⌘' | F10 or Ctrl-' |
 |Step Into | F11 or ⌘; | F11 or Ctrl-; |
 |Step Out | ⇧F11 or ⇧⌘; | Shift-F11 or Ctrl-Shift-; |
+|Edit Breakpoint | Ctrl+Click | Ctrl+Click |
