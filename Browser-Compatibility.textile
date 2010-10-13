@@ -6,6 +6,7 @@ h4. Working
 ** 6.0.* - fully
 ** 5.0.* - browse to localhost broken, use 127.0.0.1
 ** 7.0.544.0 dev - fully. Note only tested this version of 7.0.*, other versions may work.
+** 8.0.552.0 dev - fully.
 
 h4. Broken
 
