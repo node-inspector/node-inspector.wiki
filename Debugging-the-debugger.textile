@@ -4,11 +4,11 @@ Node-inspector consists of two parts, front-end (browser) and back-end (node). T
 
 h2. Debugging the front-end
 
-This is the easiest to set up. Just start your browser's debugger while on the node-inspector page. Node specific code is in the front-end/node folder, thats a good place to start.
+This is the easiest to set up. Just start your browser's debugger while on the node-inspector page. Node specific code is in the @front-end/node@ folder, thats a good place to start.
 
 h2. Debugging the back-end
 
-It's easiest to explain this procedure with an example. NOTE: The npm installed @node-inspector@ can't be used as the debug target, but can be your working debugger. For simplicity this sample only uses the a cloned git repo.
+It's easiest to explain this procedure with an example. NOTE: The npm installed @node-inspector@ can't be used as the debug target, but can be your working debugger. For simplicity this sample only uses a cloned git repo.
 
 At the end you will have 3 pages running:
 
