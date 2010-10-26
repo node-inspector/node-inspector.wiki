@@ -9,3 +9,5 @@
 * [[Browser Compatibility]]
 
 * [[Troubleshooting]]
+
+* [[Debugging the debugger]]
