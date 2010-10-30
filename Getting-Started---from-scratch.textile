@@ -1,11 +1,11 @@
-h2. On Ubuntu (lucid)
+h2. On Ubuntu (lucid or maverick)
 
 Please don't be offended by the explicit commands, I know you know them already, but my dad doesn't :)
 
 * download and install chrome
 ## "http://www.chromium.org/getting-involved/dev-channel":http://www.chromium.org/getting-involved/dev-channel
 
-* sudo apt-get install git-core g++ libssl-dev
+* sudo apt-get install git-core g++ libssl-dev autoconf
 
 * create a source directory
 ## mkdir ~/code
@@ -13,10 +13,9 @@ Please don't be offended by the explicit commands, I know you know them already,
 
 * download node  
 ## git clone http://github.com/ry/node.git
-## git checkout v0.2;   (or latest stable branch)
+## git checkout v0.3.0;   (or latest stable branch)
 ## cd node
-## export GCC_VERSION=44
-## configure
+## ./configure
 ## make
 ## make install
 ## cd ..
@@ -31,7 +30,7 @@ Please don't be offended by the explicit commands, I know you know them already,
 node-inspector &
 node --debug path/to/yourprogram.js
 
-* browse to http://127.0.0.1:8080 in chrome
+* browse to http://127.0.0.1:8080/debug?port=5858 in chrome
 
 * if you can't get javascript source to pop up, send me an email
 ## git log -1
