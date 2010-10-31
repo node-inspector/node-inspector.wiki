@@ -1,4 +1,28 @@
-h2. Debugger Keyboard Commands
+h2. Inspector
+
+|_. Command |_. Mac |_. Windows / Linux |
+|Next Panel  | ⌘]      | Ctrl-] |
+|Previous Panel	 | ⌘[ | Ctrl-[ |
+|Toggle Console | Esc | Esc |
+|Focus Search Box | ⌘F | Ctrl-F |
+|Find Next	 | ⌘G | Ctrl-G |
+|Find Previous | ⇧⌘G | Ctrl-Shift-G |
+
+h2. Console
+
+|_. Command |_. Mac |_. Windows / Linux |
+|Next Suggestion | Tab | Tab |
+|Previous Suggestion	 | ⇧Tab | Shift-Tab |
+|Accept Suggestion | Right | Right |
+|Previous Command / Line | Up | Up |
+|Next Command / Line | Down | Down |
+|Previous Command | ⌃P |  |
+|Next Command | ⌃N |  |
+|Clear History | ⌘K or ⌃L | Ctrl-L |
+|Execute | Return | Enter |
+
+
+h2. Debugger
 
 |_. Command |_. Mac |_. Windows / Linux |
 |Select Next Call Frame | ⌃. | Ctrl-. |
@@ -7,4 +31,4 @@ h2. Debugger Keyboard Commands
 |Step Over | F10 or ⌘' | F10 or Ctrl-' |
 |Step Into | F11 or ⌘; | F11 or Ctrl-; |
 |Step Out | ⇧F11 or ⇧⌘; | Shift-F11 or Ctrl-Shift-; |
-|Edit Breakpoint | Ctrl+Click | Ctrl+Click |
+|Edit Breakpoint | ⌃Click | Ctrl-Click |
