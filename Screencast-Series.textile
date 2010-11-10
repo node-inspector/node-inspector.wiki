@@ -1,0 +1,19 @@
+h2. Version 0.1
+
+# [[Installation|http://www.youtube.com/watch?v=HJOH0-g8f6E]] (1:11) Nov. 8, 2010
+** installing with npm
+** starting a node with debugging
+** launching the inspector
+# [[User Interface Overview|http://www.youtube.com/watch?v=fCASP6SBs_o]] (2:25) Nov. 8, 2010
+** browsing source files
+** setting a breakpoint
+** stepping execution
+** navigating the callstack
+** examining variables
+** pause on exceptions
+# More to come...
+
+h2. Previous versions
+
+# [[Version 0.0.3|http://www.youtube.com/watch?v=AOnK3NVnxL8]] (11:44) August 17, 2010
+
