@@ -40,3 +40,6 @@ h4. Broken
 * IE
 ** 8.*
 ** 7.*
+
+* Firefox
+** 5.0
