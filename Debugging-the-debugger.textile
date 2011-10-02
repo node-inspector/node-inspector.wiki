@@ -1,6 +1,6 @@
 h2. Background
 
-Node-inspector consists of two parts, front-end (browser) and back-end (node). The front-end consists of the web inspector code from WebKit and some adapter code that communicated with the back-end. The back-end code is a node process that proxies messages from the front-end and the node debugger back and forth. Either part can be debugged independently or simultaneously. Hold on, cuz things might get a little weird. And remember, the bug your debugging is also in the debugger your debugging with (just hopefully not at the same point in time). Good Luck :)
+Node-inspector consists of two parts, front-end (browser) and back-end (node). The front-end consists of the web inspector code from WebKit and some adapter code that communicated with the back-end. The back-end code is a node process that proxies messages from the front-end and the node debugger back and forth. Either part can be debugged independently or simultaneously. Hold on, cuz things might get a little weird. And remember, the bug you're debugging is also in the debugger you're debugging with (just hopefully not at the same point in time). Good Luck :)
 
 h2. Debugging the front-end
 
