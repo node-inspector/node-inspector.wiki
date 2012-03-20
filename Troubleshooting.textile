@@ -1,2 +1,0 @@
-# *On Linux my node process crashes when a breakpoint is hit*
-  - if your gcc version is 4.4.* export GCC_VERSION=44 and rebuild node
