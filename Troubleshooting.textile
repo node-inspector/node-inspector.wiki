@@ -1,4 +1,2 @@
 # *On Linux my node process crashes when a breakpoint is hit*
   - if your gcc version is 4.4.* export GCC_VERSION=44 and rebuild node
-# *Gmail imap isn't sending AUTH=PLAIN as a capability, but it still accepts plain text login (for now) with hack
-  - hack:  else if (this.capabilities.indexOf('AUTH=PLAIN') !== -1 || 1) {
