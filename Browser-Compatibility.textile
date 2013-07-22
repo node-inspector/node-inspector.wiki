@@ -1,3 +1,8 @@
-Node Inspector works in Blink browser only: Google Chrome 25+, Opera 15+.
+Node Inspector works in Blink browsers only: 
+* Google Chrome 25+
+* Opera 15+.
 
-Safari, Firefox and Internet Explorer are unfortunately not supported.
+Other browsers are unfortunately not supported:
+* Safari
+* Firefox
+* Internet Explorer
