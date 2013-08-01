@@ -11,3 +11,9 @@
 * [[Troubleshooting]]
 
 * [[Debugging the debugger]]
+
+h2. Developers
+
+* [[Contributing]]
+
+* [[Developer's Guide]]
