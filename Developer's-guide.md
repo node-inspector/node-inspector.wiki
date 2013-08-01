@@ -19,7 +19,7 @@ The backend consist of several parts (all files are in `lib`).
 
 * Agents implement [Developer Tools Protocol](https://developers.google.com/chrome-developer-tools/docs/protocol/tot/index), which is used for communication between front-end and back-end. The protocol itself has a concept of agents, Node Inspector's agents are the same.
 
-* `DebuggerClient.js`, `debugger.js` and `callback.js` implement a client for V8 debugger protocol.
+* `DebuggerClient.js`, `debugger.js` and `callback.js` implement a client for [V8 debugger protocol](https://code.google.com/p/v8/wiki/DebuggerProtocol). (The protocol documentation is very incomplete.)
 
 * A lot of functionality is extracted into standalone classes, which makes it easier to test it in isolation.
   * `convert.js` implements conversions between types used by DevTools and V8 debugger.
@@ -27,6 +27,16 @@ The backend consist of several parts (all files are in `lib`).
   * `FrontendCommandHandler` listens for front-end messages and dispatches them to Agents
   * `ScriptManager` keeps track of javascript files loaded in V8 runtime
   * `ScriptFileStorage` can load, save and list javascript source on disk
+
+## Reverse-engineering the front-end
+
+The internal documentation for Blink Developer Tools front-end and protocol is quite often incomplete and you have to intercept the communication between DevTools and the backend in Chrome to understand how it works.
+
+There are two tools to help:
+
+1. Enable `this.dumpInspectorProtocolMessages` in `front-end/InspectorBackend.js`. All messages (requests, responses, events) will be logged to DevTools console.
+
+2. Run the front-end against the Chrome/Chromium back-end to see what does the "real" implementation do. See "Running" in [Chrome Developer Tools documentation](https://developers.google.com/chrome-developer-tools/docs/contributing).
 
 ## Upgrading the front-end
 
