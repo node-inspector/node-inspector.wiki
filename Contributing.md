@@ -3,6 +3,7 @@
 The only "official" Node Inspector repository is https://github.com/node-inspector/node-inspector. For code, docs, tests, or anything else, node-inspector/node-inspector is the repository where all patches have to end up if they are going to be in the release. To submit a patch fork the repository and send a pull request via github to node-inspector/node-inspector.
 
 ## Some participation guidelines
+* Miguel de Icaza has a good post on [Open Source Contribution Etiquette](http://tirania.org/blog/archive/2010/Dec-31.html) that is worth reading, as the guidance he gives applies well to Node Inspector.
 * Create a github issue for large changes and discuss the change there before coding
 * Javascript code style should follow [Google's JavaScript style guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml) and be run through the linter. `npm run lint` to validate, you need to have GJsLint installed.
 
