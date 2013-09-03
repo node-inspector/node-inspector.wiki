@@ -12,12 +12,18 @@ The only "official" Node Inspector repository is https://github.com/node-inspect
 Node Inspector comes with an automated test suite run via "npm test". The tests are written in BDD style using [mocha](http://visionmedia.github.io/mocha/) and [chai](http://chaijs.com/api/bdd/).
 
 ## Git commits/patches
-1. the first line should be maximum 50 columns
-1. the second line should be blank
-1. any additional lines should not exceed 72 columns.
-1. should have the author field properly filled out with your full name and email address.
 
-To generate patch files:
+Commit messages should follow follow [50/72 format](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html), i.e.
+
+- First line is 50 characters or less and summarises the commit
+- Then a blank line
+- Remaining text should be wrapped at 72 characters and provide longer/additional information.
+
+Note that we use past tense in commit messages (as opposed to what is used by other git projects).
+
+Commits must have the author field properly filled out with your name and email address.
+
+Use [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html) for your work on Node Inspector:
 
 1. Clone the [git repository](https://github.com/node-inspector/node-inspector).
 1. Create a branch for you change/feature off of the master branch.
