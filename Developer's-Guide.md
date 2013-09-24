@@ -40,4 +40,18 @@ There are two tools to help:
 
 ## Upgrading the front-end
 
-(TBD)
+1. Pick the Blink branch you would like to update to from [list of all branches](http://src.chromium.org/blink/branches/chromium).
+
+2. Run `tools/update-front-end.sh {branch-number}`. 
+
+3. Review diffs to find out any breaking changes. Be prepared to spend possibly large amount of time to fix them all.
+
+4. Commit the updated front-end.
+
+5. Re-apply changes to `front-end/inspector.html`, commit the fixed version.
+
+6. Fix all problems found in step 3.
+
+7. Test basic scenarios (set breakpoint, step through code, inspect variables, live edit) to make sure they still work, fix any problems found.
+
+8. Submit a pull request.
