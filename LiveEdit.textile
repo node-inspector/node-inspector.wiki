@@ -1,4 +1,4 @@
-h1. Editing running code test changed from h2 to h1
+h1. Editing running code
 
 # double-click on the line of code you'd like to edit
 # change the code
