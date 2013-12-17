@@ -34,7 +34,12 @@ The internal documentation for Blink Developer Tools front-end and protocol is q
 
 There are two tools to help:
 
-1. Enable `this.dumpInspectorProtocolMessages` in `front-end/InspectorBackend.js`. All messages (requests, responses, events) will be logged to DevTools console.
+1. Enable protocol debug logs by starting the Node Inspector via the following command line. Node Inspector will dump all message to stdout/stderr.
+  ```
+  $ DEBUG=node-inspector:protocol:* node-inspector
+  ```
+
+  Alternatively, you can enable `this.dumpInspectorProtocolMessages` in `front-end/InspectorBackend.js`. All messages (requests, responses, events) will be logged to DevTools console.
 
 2. Run the front-end against the Chrome/Chromium back-end to see what does the "real" implementation do. See "Running" in [Chrome Developer Tools documentation](https://developers.google.com/chrome-developer-tools/docs/contributing).
 
