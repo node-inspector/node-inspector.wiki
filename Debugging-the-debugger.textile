@@ -8,29 +8,33 @@ This is the easiest to set up. Just start your browser's debugger while on the n
 
 h2. Debugging the back-end
 
-It's easiest to explain this procedure with an example. NOTE: The npm installed @node-inspector@ can't be used as the debug target, but can be your working debugger. For simplicity this sample only uses a cloned git repo.
+It's easiest to explain this procedure with an example. This example assumes you are debugging an HTTP application located at hello.js running on port 8000.  You will be launching one instance of node-inspector to debug the app, and another instance of node-inspector to debug the first instance.
 
 At the end you will have 3 pages running:
 
-* (1) the test app page
+* **(#1) Test app:** This is a node application running hello.js on port 8000, started in debug mode. If you have a specific application you want to debug, you should substitute the path and the port appropriately while following the steps below.  Otherwise, grab the Hello HTTP example from "here":http://howtonode.org/hello-node and save it as hello.js.
 
-* (2) instance 1 of node-inspector (debugging test/hello.js)
+* **(#2) Debug target:** This is instance 1 of node-inspector (which is debugging hello.js).  This instance needs to be running from source (i.e., launched from @bin/inspector.js@ in the cloned repository), and it needs to be launched in debug mode; however, you need to assign it a debug port that is different from the default 5858, which is already taken by the test app's debugger. You can do this by setting the @--debug@ parameter to a specific value; e.g., @node --debug=7878 bin/inspector.js@.
 
-* (3) instance 2 of node-inspector (debugging instance 1 back-end)
+bq. Note that the globally-installed @node-inspector@ (installed using @npm install -g node-inspector@) cannot be used as the debug target; however, you *may* use it as your working debugger for the next part.
 
-# start hello.js
-   @node --debug test/hello.js@
-# browse to (1) http://localhost:8124
-# start node-inspector
-   @node --debug=7878 bin/inspector.js@
-# browse to (2) http://localhost:8080
-# start another node-inspector
-   @node bin/inspector.js --web-port=9090@
-# browse to (3) http://localhost:9090
+* **(#3) Working debugger:** This is instance 2 of node-inspector (which is debugging instance 1).  For this, you may use either the globally-installed node-inspector, or just start a second instance from source.  The important part is you need to give this instance a different web port to listen on (e.g., using @--web-port 9090@), and you also need to point Node Inspector to the correct V8 debugger port for instance 1 (e.g., using @--debug-port 7878@).
 
-The second node-inspector (3) will also attach to test/hello.js but you don't want this. Disconnect by clicking the blue check icon in the lower left corner. You should now see an empty panel with an input field for the port number to connect to. Change this value to 7878 and click 'Connect to Node'. Your second node-inspector is now connected to the back-end of the first node-inspector.
+h3. Instructions
 
-Use (3) to set breakpoints on (2). Interact with (2) to hit your breakpoints. Setting breakpoints on (2) will debug (1).
+Here are the steps to get all of these up and running:
+
+# **Start your test app**:
+## Run @node --debug hello.js@ in the terminal.
+## Open @http://localhost:8000@ in the browser.
+# **Start instance 1 of node-inspector:**
+## Run @node --debug=7878 bin/inspector.js@ in the terminal.
+## Open @http://localhost:8080/debug?port=5858@ in the browser.
+# **Start instance 2 of node-inspector:**
+## Run @node bin/inspector.js --web-port 9090 --debug-port 7878@ in the terminal.
+## Open @http://localhost:9090/debug?port=7878@ in the browser.
+
+Your second node-inspector should now be connected to the back-end of the first node-inspector.  Use (#3) to set breakpoints on (#2). Interact with (#2) to hit your breakpoints. Setting breakpoints on (#2) will debug (#1).  Got it?  Easy as pie!
 
 h2. All the way
 
