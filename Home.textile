@@ -17,3 +17,5 @@ h2. Developers
 * [[Contributing]]
 
 * [[Developer's Guide]]
+
+* [[Debugging the debugger]]
