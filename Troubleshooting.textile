@@ -1,2 +1,5 @@
 # *On Linux my node process crashes when a breakpoint is hit*
   - if your gcc version is 4.4.* export GCC_VERSION=44 and rebuild node
+
+# *UI does not load, even with no content blocking scripts*
+  - Try modifying the socket.io transports in lib/debug-server.js to ['htmlfile', 'xhr-polling', 'jsonp-polling']
