@@ -30,3 +30,14 @@ Use [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html) for your w
 1. Make your change. Remember to update tests as well as code!
 1. Commit your change and push it to github.
 1. Use github's pull requests to submit the patch.
+
+## Addressing code review issues
+
+Once you have submitted a pull request, Node Inspector maintainers will review the changes. More often than not, some of your code needs to be improved before the patch is accepted.
+
+You don't have to create a new pull request to update your patch. Simply add more commits to your branch, github will automatically add them to the pull request. This way it's also easier to know what has been changed from the last review, which makes the life of maintainers much easier.
+
+When all issues are resolved and the code is good to merge, you can squash the commits to keep the history concise. Google for "git rebase interactive" to learn how to clean up your git history.
+
+Note that after the history was rewritten, `git push` will be rejected by the git server. Don't worry about that, just tell git to push it anyway: `git push -f`.
+
