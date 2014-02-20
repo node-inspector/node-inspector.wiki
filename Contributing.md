@@ -19,8 +19,6 @@ Commit messages should follow follow [50/72 format](http://tbaggery.com/2008/04/
 - Then a blank line
 - Remaining text should be wrapped at 72 characters and provide longer/additional information.
 
-Note that we use past tense in commit messages (as opposed to what is used by other git projects).
-
 Commits must have the author field properly filled out with your name and email address.
 
 Use [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html) for your work on Node Inspector:
