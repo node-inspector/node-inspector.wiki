@@ -27,3 +27,7 @@ All debug logs are prefixed with `node-inspector`.
 
  - `DEBUG=node-inspector*` prints everything
  - `DEBUG=node-inspector:protocol:*` dumps DevTools and V8 debugger communication.
+
+## See also
+
+Documentation of the debug module: https://github.com/visionmedia/debug#conventions
