@@ -19,7 +19,7 @@ The backend consist of several parts (all files are in `lib`).
 
 * Agents implement [Developer Tools Protocol](https://developers.google.com/chrome-developer-tools/docs/protocol/tot/index), which is used for communication between front-end and back-end. The protocol itself has a concept of agents, Node Inspector's agents are the same.
 
-* `DebuggerClient.js`, `debugger.js` and `callback.js` implement a client for [V8 debugger protocol](https://code.google.com/p/v8/wiki/DebuggerProtocol). (The protocol documentation is very incomplete.)
+* `DebuggerClient.js`, `debugger.js` and `callback.js` implement a client for [V8 debugger protocol](https://code.google.com/p/v8/wiki/DebuggerProtocol). The official protocol documentation is very incomplete. Alternative protocol documentation: [bugger's PROTOCOL.md](https://github.com/buggerjs/bugger-v8-client/blob/jk/document-commands/PROTOCOL.md)
 
 * A lot of functionality is extracted into standalone classes, which makes it easier to test it in isolation.
   * `convert.js` implements conversions between types used by DevTools and V8 debugger.
