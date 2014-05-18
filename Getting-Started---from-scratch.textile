@@ -23,6 +23,7 @@ Please don't be offended by the explicit commands, I know you know them already,
 * download node-inspector
 ## git clone http://github.com/dannycoates/node-inspector.git
 ## cd node-inspector
+## npm install
 ## node bin/inspector.js &
 ## node --debug test/hello.js
 
