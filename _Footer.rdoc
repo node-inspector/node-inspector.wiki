@@ -1,1 +1,1 @@
- hello ffff
+console.log('hehe')
